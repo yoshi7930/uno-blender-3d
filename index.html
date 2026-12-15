@@ -13,9 +13,14 @@
     <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
     <title>UNO — Blender 3D Edition</title>
     <style>
-      :root {
-        --table-bg-landscape: url('./assets/scene/table_landscape.png');
-        --table-bg-portrait: url('./assets/scene/table_portrait.png');
+      /* HTML基準の相対パスで直接指定（CSS変数経由のdist/assets/二重解決を防止） */
+      .table-stage {
+        background-image: url('./assets/scene/table_landscape.png');
+      }
+      @media (orientation: portrait), (max-width: 768px) {
+        .table-stage {
+          background-image: url('./assets/scene/table_portrait.png');
+        }
       }
     </style>
     <link rel="preconnect" href="https://fonts.googleapis.com" />

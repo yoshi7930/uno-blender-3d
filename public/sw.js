@@ -1,5 +1,5 @@
 // UNO — Blender 3D Edition Service Worker
-const CACHE_NAME = 'uno-blender-3d-v1';
+const CACHE_NAME = 'uno-blender-3d-v2';
 const CORE_ASSETS = [
   './',
   './index.html',
